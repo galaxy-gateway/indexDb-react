@@ -1,5 +1,9 @@
 # @starpower/use-indexdb
 
+<p align="center">
+  <img src="assets/logo.jpg" alt="indexDb-react" width="280">
+</p>
+
 A powerful React library for using IndexedDB as state management with TypeScript support.
 
 ## Features
