@@ -290,4 +290,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## Support
 
-For issues and questions, please visit the [GitHub Issues](https://github.com/starpower/use-indexdb/issues) page.
+For issues and questions, please visit the [GitHub Issues](https://github.com/galaxy-gateway/indexDb-react/issues) page.
